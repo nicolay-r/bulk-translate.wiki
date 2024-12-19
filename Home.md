@@ -21,6 +21,5 @@ TEXTS = [
     # ...
 ]
 
-
 # Step 3. Use it!
 data_it = translator.iter_translated_data(data_dict_it=TEXTS, prompt="{text}")
