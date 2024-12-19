@@ -16,7 +16,11 @@ translator = Translator(parse_spans=True,
                         src="auto",
                         dest="en")
 
+TEXTS = [
+    {"text": "C'était en [juillet_1805] , et l'oratrice était la célèbre [Anna_Pavlovna]"}
+    # ...
+]
+
+
 # Step 3. Use it!
-data_it = translator.iter_translated_data(
-    data_dict_it=[{"text": TestTranslatorPipeline.text}],
-    prompt="{text}")
+data_it = translator.iter_translated_data(data_dict_it=TEXTS, prompt="{text}")
