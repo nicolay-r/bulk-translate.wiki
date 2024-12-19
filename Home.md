@@ -1,7 +1,8 @@
 ## API Example
 
+This is an example of the API utilization:
 
-```
+```python
 # Step 1. Intialize model.
 translation_model = dynamic_init(src_dir="../models",
                                  class_filepath="googletrans_310a.py",
