@@ -14,6 +14,7 @@ translator = Translator(translate_spans=False,
                         src="auto",
                         dest="en")
 
+# Composing texts. Spans as lists
 TEXTS = [
     {"text": ["C'était en",  ["juillet 1805"] , "et l'oratrice était la célèbre", ["Anna Pavlovna"]]}
     # ...
