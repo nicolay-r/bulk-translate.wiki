@@ -4,13 +4,13 @@ This is an example of the API utilization:
 
 ```python
 # Step 1. Intialize model.
-translation_model = dynamic_init(class_filepath="googletrans_310a.py",
-                                 class_name="GoogleTranslateModel")()
+model = dynamic_init(class_filepath="googletrans_310a.py",
+                     class_name="GoogleTranslateModel")()
 
 # Step 2. Initialize pipeline translator.
 translator = Translator(translate_spans=False,
-                        translation_model=translation_model,
-                        # GoogleTranslator custom arguments.
+                        translation_model=model,
+                        # model custom args.
                         src="auto",
                         dest="en")
 
