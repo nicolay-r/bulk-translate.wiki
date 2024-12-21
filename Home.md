@@ -15,7 +15,7 @@ translator = Translator(translate_spans=False,
                         dest="en")
 
 TEXTS = [
-    {"text": "C'était en [juillet_1805] , et l'oratrice était la célèbre [Anna_Pavlovna]"}
+    {"text": ["C'était en",  ["juillet 1805"] , "et l'oratrice était la célèbre", ["Anna Pavlovna"]]}
     # ...
 ]
 
